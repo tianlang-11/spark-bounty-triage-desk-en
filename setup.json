@@ -1,0 +1,98 @@
+{
+  "harness": {
+    "version": "AgentKernel",
+    "commit": "241b2d51e9c5c8c6a12287e90ab6e1eddf0f18a6",
+    "toolMode": "auto",
+    "workingDirectory": "C:\\Users\\LSPD\\.codex\\visualizations\\2026\\12\\26\\01a2b465-3721-77d3-9ab2-bc95d7af2996\\spark-en\\runs\\2026-12-27T09-15-12-516Z\\workspace"
+  },
+  "model": {
+    "id": "spark-x2.6-1.7b",
+    "repository": "XHToken/Spark-X2.6-1.7B-GGUF",
+    "revision": "d975b0a516dc8246432468178e28bc32d1ba52dc",
+    "file": "Spark-X2.6-1.7B-Q4_K_M.gguf",
+    "quantization": "Q4_K_M",
+    "bytes": 1768720512,
+    "settings": {
+      "device": "none",
+      "gpuLayers": 0,
+      "threads": "auto",
+      "contextWindow": 20480,
+      "outputTokenLimit": 2048,
+      "idleSeconds": 900,
+      "generationAcceleration": false,
+      "kvCache": "f16"
+    },
+    "localTransport": {
+      "executable": "llama-server.exe",
+      "launchArgs": [
+        "--model",
+        "E:\\SparkACEHarness Models-LTe9oE\\spark-x2.6-1.7b\\Spark-X2.6-1.7B-Q4_K_M.gguf",
+        "--alias",
+        "spark-x2.6-1.7b",
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "18321",
+        "--ctx-size",
+        "20480",
+        "--n-predict",
+        "2048",
+        "--parallel",
+        "1",
+        "--device",
+        "none",
+        "--gpu-layers",
+        "0",
+        "--fit",
+        "off",
+        "--threads",
+        "12",
+        "--sleep-idle-seconds",
+        "900",
+        "--cache-ram",
+        "1024",
+        "--reasoning",
+        "off",
+        "--reasoning-budget",
+        "0"
+      ]
+    },
+    "preparedAt": "2026-12-27T09:15:25.944Z"
+  },
+  "recommendedSettings": {
+    "device": "none",
+    "gpuLayers": 0,
+    "threads": "auto",
+    "contextWindow": 20480,
+    "outputTokenLimit": 2048,
+    "idleSeconds": 900,
+    "generationAcceleration": false,
+    "kvCache": "f16"
+  },
+  "runtimeControls": {
+    "llamaReasoning": "default",
+    "llamaThinkBudget": "default"
+  },
+  "deviceCapabilities": [
+    {
+      "id": "Vulkan0",
+      "name": "AMD Radeon(TM) 890M Graphics",
+      "totalMiB": 10044,
+      "freeMiB": 9542,
+      "kv": {
+        "vendor": "1002",
+        "pci": "150e",
+        "driver": "8388939",
+        "q8": true,
+        "v8": true,
+        "dspark": false,
+        "legacy": false
+      }
+    }
+  ],
+  "node": "v24.11.1",
+  "platform": "win32",
+  "arch": "x64",
+  "cpuCount": 24,
+  "totalMemoryBytes": 12474757120
+}

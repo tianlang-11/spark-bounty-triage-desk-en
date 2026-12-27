@@ -1,0 +1,138 @@
+{
+  "purpose": "English derivative of the unmodified local Spark-X2.6 run for public review. No model output or deterministic check result was rewritten.",
+  "run": {
+    "startedAt": "2026-12-27T09:15:12.534Z",
+    "finishedAt": "2026-12-27T09:40:03.795Z",
+    "elapsedMs": 1491263,
+    "eventCount": 560,
+    "finalEventType": "run.finished",
+    "finalEventHasError": false,
+    "responseExists": true
+  },
+  "model": {
+    "id": "spark-x2.6-1.7b",
+    "repository": "XHToken/Spark-X2.6-1.7B-GGUF",
+    "revision": "d975b0a516dc8246432468178e28bc32d1ba52dc",
+    "quantization": "Q4_K_M",
+    "settings": {
+      "device": "none",
+      "gpuLayers": 0,
+      "threads": "auto",
+      "contextWindow": 20480,
+      "outputTokenLimit": 2048,
+      "idleSeconds": 900,
+      "generationAcceleration": false,
+      "kvCache": "f16"
+    },
+    "localLaunchArguments": [
+      "--model",
+      "E:\\SparkACEHarness Models-LTe9oE\\spark-x2.6-1.7b\\Spark-X2.6-1.7B-Q4_K_M.gguf",
+      "--alias",
+      "spark-x2.6-1.7b",
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "18321",
+      "--ctx-size",
+      "20480",
+      "--n-predict",
+      "2048",
+      "--parallel",
+      "1",
+      "--device",
+      "none",
+      "--gpu-layers",
+      "0",
+      "--fit",
+      "off",
+      "--threads",
+      "12",
+      "--sleep-idle-seconds",
+      "900",
+      "--cache-ram",
+      "1024",
+      "--reasoning",
+      "off",
+      "--reasoning-budget",
+      "0"
+    ]
+  },
+  "tools": [
+    {
+      "name": "read",
+      "status": "completed"
+    },
+    {
+      "name": "write",
+      "status": "completed"
+    }
+  ],
+  "output": {
+    "totalTokens": 1213,
+    "generationMs": 1412845,
+    "responses": [
+      {
+        "response": 1,
+        "inputTokens": 6009,
+        "outputTokens": 111,
+        "cacheReadTokens": 0,
+        "cacheWriteTokens": 0,
+        "totalTokens": 6120,
+        "firstTokenMs": 31281,
+        "generationMs": 21937
+      },
+      {
+        "response": 2,
+        "inputTokens": 6786,
+        "outputTokens": 1063,
+        "cacheReadTokens": 5926,
+        "cacheWriteTokens": 0,
+        "totalTokens": 7849,
+        "firstTokenMs": 5585,
+        "generationMs": 1304619
+      },
+      {
+        "response": 3,
+        "inputTokens": 7965,
+        "outputTokens": 39,
+        "cacheReadTokens": 6269,
+        "cacheWriteTokens": 0,
+        "totalTokens": 8004,
+        "firstTokenMs": 23066,
+        "generationMs": 86289
+      }
+    ]
+  },
+  "selectedChecks": {
+    "itemCount": 12,
+    "labelMatches": 10,
+    "needsReview": 2,
+    "evidenceStringsLocatedVerbatim": 12,
+    "predictedDistribution": {
+      "Review": 6,
+      "Exclude": 4,
+      "Contest": 1,
+      "Candidate": 1
+    },
+    "mismatches": [
+      {
+        "id": "B",
+        "predicted": "Review",
+        "reference": "Exclude",
+        "source": "USD 1.50 per entry. The listing shows Open. The organizer's original post says all 40 slots are full; it is only waiting for the last person's delivery.",
+        "evidence": "The listing shows Open. The organizer's original post says all 40 slots are full; it is only waiting for the last person's delivery."
+      },
+      {
+        "id": "L",
+        "predicted": "Review",
+        "reference": "Candidate",
+        "source": "CNY 80 is paid for each merged record. Funds are already held in platform escrow, AI assistance is allowed, slots remain, and no upfront payment is required.",
+        "evidence": "CNY 80 is paid for each merged record. Funds are already held in platform escrow, AI assistance is allowed, slots remain, and no upfront payment is required."
+      }
+    ]
+  },
+  "transcriptPublication": {
+    "rawTranscriptPublished": false,
+    "rawTranscriptNote": "The raw Harness transcript stays local because the model added a non-English closing sentence and Harness emitted one localized phase label. This English summary preserves the tool calls, usage, timings, checks, and final event; response.json and review.csv are unmodified."
+  }
+}
