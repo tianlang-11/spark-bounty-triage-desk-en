@@ -139,6 +139,7 @@ The local process requires internet access for installation and the first Python
 
 ## Submission status and disclosure
 
+- **Published entry:** Hugging Face Discussion #59, https://huggingface.co/XHToken/Spark-X2.6-1.7B-GGUF/discussions/59, registered in the original challenge issue at https://github.com/XHToken/spark-ace-harness/issues/7#issuecomment-8109161095.
 - **Human participant:** GitHub user `tianlang-11`. The account owner set the goal, authorized public posting and account use, and owns any decision to act on the output.
 - **AI assistance:** OpenAI Codex wrote the driver and report, ran the local model and checks, audited the result, and prepared the screenshots.
 - **Data:** All listings are synthetic. No private tickets, ledgers, contacts, credentials, or customer data were used.
